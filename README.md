@@ -28,6 +28,8 @@
 
 I run a multi-master Kubernetes cluster on Proxmox, with Cilium, Argo CD, TrueNAS and MooseFS distributed storage. It's where I get to break things safely.
 
+<sub>[🔒](https://github.com/perldj?tab=repositories&type=private&sort=updated)</sub>
+
 ### Away from the keyboard
 
 🎸 Blues guitar and DADGAD tuning · 📷 Photography · 🌱 Gardening · 🎮 Gaming
